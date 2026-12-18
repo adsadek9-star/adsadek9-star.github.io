@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.senny.twa",
+      "sha256_cert_fingerprints": ["D0:AF:EB:AC:93:C1:CD:D7:E6:4A:7F:CD:1C:82:73:77:94:26:E5:48:A7:04:FD:C7:D1:65:CF:B2:BD:F8:A9:5A"]
+    }
+  }
+]
